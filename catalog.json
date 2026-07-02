@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "Name": "Old Chat Bubble Style",
+    "Author": "wakushik",
+    "Version": "1.0.0",
+    "Category": "Visual",
+    "Description": "Reverts chat bubbles to Roblox's older rounded style.",
+    "FolderName": "old-chat-bubbles",
+    "DownloadUrl": "https://raw.githubusercontent.com/wakushik/LunaOS-Mods/main/old-chat-bubbles.zip"
+  }
+]
